@@ -1,6 +1,6 @@
 
 """
-Health Assistant: COVID-19 Help Chatbot
+Movie : COVID-19 Help Chatbot
 Powered by Groq + LangChain + Streamlit
 
 Run:
